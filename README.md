@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi there, I'm Ethan
+
+## About Me
+I'm a 5th year computer engineering student at the University of Florida with a huge interest in all things robotics! I hope to one day be apart of the space industry and below are some projects I've done to help me learn along the way.
 
 <!--
 **Gairolld/gairolld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
