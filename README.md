@@ -30,7 +30,7 @@ Ceramnote is a digital database for more than 10,000 ceramic test pieces used at
 ## SubjuGator 9 - Spring 2025 - Present
 SubjuGator 9 is the unmanned underwater vehicle from the Machine Intelligences Lab for the RoboSub and RobotX competitions. My first contributions to this vehicle was creating a battery monitor board that used an ADC and a ROS2 node to read the current voltage and keep a running average that when dropping under a threshold would call the software kill service to cut power to all the thrusters. Next I created the ROS2 node that could be configured to the gripper, dropper, and torpedo launcher with services that could run each mechanism from any directory reducing the testing time by 2 minutes for every test.
 <p align="center">
-  <img width="234" height="250" alt="image" src="https://github.com/user-attachments/assets/4ee96b91-4d71-4352-af89-5a314da33772" />
+  <img width="515" height="250" alt="image" src="https://github.com/user-attachments/assets/48170c64-955d-41f7-a1d7-58eeb119117b" />
   <img width="515" height="250" alt="image" src="https://github.com/user-attachments/assets/c1617e76-8ac8-4f77-9ea5-e073f272a8a4" />
 </p>
 
