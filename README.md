@@ -23,13 +23,13 @@ Ceramnote is a digital database for more than 10,000 ceramic test pieces used at
 3D Print Preview is a robot arm with 3 degrees of freedom along with a custom slicer that takes in G-Code from a .STL and reduces it to a simpler light path for an LED on the end of the arm. Paired with a camera taking long exposure images, a 3D representation could be created of a model without printing it. This research project was a proof of concept that if visited again would be able to create to-scale light drawings in any environment.
 <p align="center">
   <img width="246" height="250" alt="image" src="https://github.com/user-attachments/assets/d38dc338-efab-44b6-a7d7-d9de69d57cdc" />
-  <img width="646" height="931" alt="image" src="https://github.com/user-attachments/assets/f9bb0abb-ceff-4ebb-822c-71d7e1c833dd" />
+  <img width="175" height="250" alt="image" src="https://github.com/user-attachments/assets/f9bb0abb-ceff-4ebb-822c-71d7e1c833dd" />
 </p>
 
 # Smaller Projects
 
 ## SubjuGator 9 - Spring 2025 - Present
-SubjuGator 9 is the unmanned underwater vehicle from the Machine Intelligences Lab for the RoboSub and RobotX competitions. My first contributions to this vehicle was creating a battery monitor board that used an ADC and a ROS2 node to read the current voltage and keep a running average that when dropping under a threshold would call the software kill service to cut power to all the thrusters. Next I created the ROS2 node that could be configured to the gripper, dropper, and torpedo launcher with services that could run each mechanism from any directory reducing the testing time by 2 minutes for every test.
+SubjuGator 9 is the unmanned underwater vehicle from the Machine Intelligences Lab for the RoboSub and RobotX competitions. My first contributions to this vehicle was creating a battery monitor board that used an ADC and a ROS2 node to read the current voltage and kept a running average that would call the software kill service to cut power to all the thrusters when dropping below a threshold. Next I created the ROS2 node that could be configured to the gripper, dropper, and torpedo launcher with services that could run each mechanism from any directory reducing the testing time by 2 minutes for every test.
 <p align="center">
   <img width="335" height="250" alt="image" src="https://github.com/user-attachments/assets/a7fbc826-ea3c-4ad4-984b-9516c8acfc29" />
   <img width="515" height="250" alt="image" src="https://github.com/user-attachments/assets/c1617e76-8ac8-4f77-9ea5-e073f272a8a4" />
