@@ -12,7 +12,12 @@ InvestiGator 10 is the most recent autonomous drone developed at UF's Machine In
   <img width="374" height="211" alt="drone-spin" src="https://github.com/user-attachments/assets/0b095ffe-77f0-4182-9828-602f5a63a188" />
 </p>
 
-## Creamnote - Fall 2025
+## Ceramnote - Fall 2025
+Ceramnote is a digital database for more than 10,000 ceramic test pieces used at the Kyoto Institute of Industrial Technology and Culture (KIITC). My team continued work that was started by the team from the semester before us, our contribution was making sure the software was easy to install and easy to use. I achieved these by containerizing all the software into Docker and creating one-line install commands for Linux and Windows computers used by KIITC. Then I moved on to conducting most of the user testing for insight on how easy how GUI was to use, and with this information I assigned priority to different tasks and gave out tasks to my team of 4.
+<p align="center">
+  <img width="392" height="261" alt="image" src="https://github.com/user-attachments/assets/5cc61a16-2e9b-48ff-8df0-8d902a62383c" />
+  <img width="348" height="261" alt="image" src="https://github.com/user-attachments/assets/909c761c-0666-44be-9dc3-261ac303f199" />
+</p>
 
 ## 3D Print Preview - Fall 2024
 
