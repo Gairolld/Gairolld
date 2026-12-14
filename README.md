@@ -20,6 +20,10 @@ Ceramnote is a digital database for more than 10,000 ceramic test pieces used at
 </p>
 
 ## 3D Print Preview - Fall 2024
+3D Print Preview is a robot arm with 3 degrees of freedom along with a custom slicer that takes in G-Code from a .STL and reduces it to a simpler light path for an LED on the end of the arm. Paired with a camera taking long exposure images, a 3D representation could be created of a model without printing it. This research project was a proof of concept that if visited again would be able to create to-scale light drawings in any environment.
+<p align="center">
+  <img width="246" height="250" alt="image" src="https://github.com/user-attachments/assets/d38dc338-efab-44b6-a7d7-d9de69d57cdc" />
+</p>
 
 # Smaller Projects
 
